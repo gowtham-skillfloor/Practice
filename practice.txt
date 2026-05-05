@@ -1,0 +1,6 @@
+1. Renaming a file
+2. Deleting a file
+3. Amend the commit
+4. Using .gitignore
+5. Using git revert
+6. Merging branches
